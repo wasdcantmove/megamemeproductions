@@ -120,6 +120,18 @@ not operate user accounts, we generally cannot identify you in provider systems;
 you can contact us using the details below and we will help route a request or explain available
 controls.
 
+### Data deletion requests
+
+You can delete data stored on your device at any time by clearing the app's data or uninstalling
+the app. To request deletion of data processed through our advertising, analytics, or crash-reporting
+providers, email jillwilson1964@gmail.com with the subject "Data deletion request" and tell us the
+platform (iOS or Android), the app, and any available advertising identifier or approximate date of
+use. We will review the request, forward it to the relevant providers where applicable, and respond
+within 30 days. Because we do not operate user accounts and do not maintain a server-side user
+database, we may need information from you to help providers locate records, and some data may be
+retained where the law requires it or in backup/aggregate form for the periods described above.
+You can also reset or delete your advertising ID and manage personalized ads in your device settings.
+
 ## Security
 
 We use reasonable technical and organizational measures to protect information. Data sent by the
