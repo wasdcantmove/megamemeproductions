@@ -1,34 +1,180 @@
-<h1>Privacy Policy for MegaMemeProductions and all related products</h1> <p>All Apps are developed and maintained by MegaMemeProductions. This privacy policy outlines how the App collects, uses, and protects users' personal and sensitive data. By using the App, you agree to the terms of this privacy policy.</p> <h2>Information Collected</h2> <p>The App does not collect any personal data from users. However, the App may collect certain non-personal data, such as device information, usage statistics, and crash reports, for the purpose of improving the App's performance and user experience. This data is collected through third-party SDKs, such as Firebase, and is subject to their respective privacy policies.</p> <h2>Use of Information</h2> <p>The non-personal data collected by the App is used to improve the App's performance and user experience. This data may be shared with third-party service providers for the purpose of analytics and crash reporting. These service providers are bound by their respective privacy policies and are prohibited from using the data for any other purpose.</p> <h2>Protection of Information</h2> <p>The App takes reasonable measures to protect the non-personal data collected from users. This includes using secure transmission protocols, such as HTTPS, to transmit data between the App and its servers. However, no method of transmission over the internet or method of electronic storage is 100% secure, and the App cannot guarantee the absolute security of users' data.</p> <h2>Changes to Privacy Policy</h2> <p>The App may update this privacy policy from time to time. Any changes to the privacy policy will be posted on this page and will be effective immediately upon posting.</p> <p>By using the App, you acknowledge that you have read and understood this privacy policy and agree to its terms.</p> </body> </html>
+# MegaMemeProductions Privacy Policy
 
-<h2>MegaMemeProductions Terms of Service</h2>
-<h3>1. Terms</h3>
-<p>By accessing the website at <a href="https://wasdcantmove.github.io/megamemeproductions/">https://wasdcantmove.github.io/megamemeproductions/</a>, or by using any of Mega Meme Productions applications, you are agreeing to be bound by these terms of service, all applicable laws and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using or accessing this site. The materials contained in this website are protected by applicable copyright and trademark law.</p>
-<h3>2. Use License</h3>
-<ol type="a">
-   <li>Permission is granted to temporarily download one copy of the materials (information or software) on MegaMemeProductions' website for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:
-   <ol type="i">
-       <li>modify or copy the materials;</li>
-       <li>use the materials for any commercial purpose, or for any public display (commercial or non-commercial);</li>
-       <li>attempt to decompile or reverse engineer any software contained on MegaMemeProductions' website;</li>
-       <li>remove any copyright or other proprietary notations from the materials; or</li>
-       <li>transfer the materials to another person or "mirror" the materials on any other server.</li>
-   </ol>
-    </li>
-   <li>This license shall automatically terminate if you violate any of these restrictions and may be terminated by MegaMemeProductions at any time. Upon terminating your viewing of these materials or upon the termination of this license, you must destroy any downloaded materials in your possession whether in electronic or printed format.</li>
-</ol>
-<h3>3. Disclaimer</h3>
-<ol type="a">
-   <li>The materials on MegaMemeProductions' website are provided on an 'as is' basis. MegaMemeProductions makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.
-  The use of "android.permission.READ_PHONE_STATE" is a requirement for advertising purposes highlighted within Adcolony's own Privacy Policy, https://www.adcolony.com/privacy-policy/ and as such MegaMemeProductions do not keep or hold any sensitive data.</li>
-   <li>Further, MegaMemeProductions does not warrant or make any representations concerning the accuracy, likely results, or reliability of the use of the materials on its website or otherwise relating to such materials or on any sites linked to this site.</li>
-</ol>
-<h3>4. Limitations</h3>
-<p>In no event shall MegaMemeProductions or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on MegaMemeProductions' website, even if MegaMemeProductions or a MegaMemeProductions authorized representative has been notified orally or in writing of the possibility of such damage. Because some jurisdictions do not allow limitations on implied warranties, or limitations of liability for consequential or incidental damages, these limitations may not apply to you.</p>
-<h3>5. Accuracy of materials</h3>
-<p>The materials appearing on MegaMemeProductions website could include technical, typographical, or photographic errors. MegaMemeProductions does not warrant that any of the materials on its website are accurate, complete or current. MegaMemeProductions may make changes to the materials contained on its website at any time without notice. However MegaMemeProductions does not make any commitment to update the materials.</p>
-<h3>6. Links</h3>
-<p>MegaMemeProductions has not reviewed all of the sites linked to its website and is not responsible for the contents of any such linked site. The inclusion of any link does not imply endorsement by MegaMemeProductions of the site. Use of any such linked website is at the user's own risk.</p>
-<h3>7. Modifications</h3>
-<p>MegaMemeProductions may revise these terms of service for its website at any time without notice. By using this website you are agreeing to be bound by the then current version of these terms of service.</p>
-<h3>8. Governing Law</h3>
-<p>These terms and conditions are governed by and construed in accordance with the laws of Scotland and you irrevocably submit to the exclusive jurisdiction of the courts in that State or location.</p>
+**Effective date:** 1 January 2027
+**Applies to:** Gun Simulator Ultimate (iOS), Gun Sounds 2027 Ultimate / Gun Simulator Ultimate (Android), and MegaMemeProductions' related products.
+
+MegaMemeProductions ("we", "us", "our") develops and publishes sound-simulation apps. This policy
+explains what information is processed when you use our apps, why it is processed, and the choices
+you have. It applies to the apps identified above and to the public pages linked from them.
+
+## Summary
+
+- **No account is required.** We do not ask for your name, email address, contacts, photos, precise
+  location, or payment card details.
+- **Your app settings stay on your device.** Volume, haptics, flash, mirroring, unlimited-ammo,
+  full-auto, selected weapon, and reaction-time results are stored locally.
+- **The apps are supported by advertising.** Google AdMob and, on Android, AppLovin and Meta Audience
+  Network mediation may process device identifiers and ad-interaction data, subject to your consent
+  and device settings.
+- **On Android, Firebase Analytics and Crashlytics** help us understand app usage and fix crashes.
+- **You are in control.** EEA/UK/Swiss users receive a consent form where required by Google's User
+  Messaging Platform (UMP); iOS users control tracking through App Tracking Transparency (ATT); and
+  you can change available choices in your device settings or the app's privacy options.
+
+## Information processed
+
+### Information stored only on your device
+
+The apps store gameplay and preference data locally, including selected weapon, volume, mute,
+haptics, flash/muzzle-flash settings, full-auto, unlimited ammo, mirroring, and reaction-time
+statistics. This information is not transmitted to us and is removed when you delete the app or
+clear its data.
+
+### Advertising
+
+The apps display banner and interstitial ads. Our advertising partners may process:
+
+- device and advertising identifiers (for example Apple's IDFA when ATT permits it, Android
+  advertising ID, or an app/device identifier);
+- IP address and approximate location derived from it;
+- ad impressions, clicks, and interactions with the app;
+- device, operating-system, and diagnostic information.
+
+On Android, Google AdMob may share data with mediation partners AppLovin and Meta Audience Network.
+On iOS, Google Mobile Ads is used. These partners process data under their own privacy policies and
+may act as independent controllers for some processing, including advertising measurement and
+fraud prevention. With your consent, data may be used to select and measure more relevant ads; where
+consent is not given or tracking is not permitted, ads may still be shown in a limited or
+non-personalized mode.
+
+### Analytics and crash reporting
+
+On Android, Firebase Analytics and Firebase Crashlytics (Google) process app-interaction events,
+device/app information, crash logs, and diagnostic data so we can understand feature usage and
+improve reliability. On iOS, the app does not use Firebase Analytics; AdMob diagnostics are handled
+as part of the advertising service described above.
+
+### Purchases
+
+On Android, the optional "Remove Ads" product is processed by Google Play Billing. We receive
+purchase-status information needed to provide the ad-free entitlement, but we do not receive or store
+your full payment-card details. Apple and Google process their respective store transactions under
+their own privacy policies. The iOS app currently has no in-app purchases.
+
+### Support communications
+
+If you contact us for support, we receive the information you choose to send (such as your email
+address and message) and use it only to respond and maintain service records.
+
+## How we use information
+
+We use the information described above to:
+
+- provide gameplay, save preferences, and remember purchases;
+- display and measure advertising, including limiting fraud and invalid traffic;
+- understand app usage and improve features and stability;
+- provide support and respond to requests;
+- comply with legal obligations and enforce our terms.
+
+We do not sell your personal information for monetary consideration. Some privacy laws may treat
+certain sharing of identifiers with advertising partners as “sharing” or a “sale” for targeted
+advertising; where that applies, you can opt out using the consent choices described below.
+
+## Consent and your choices
+
+- **EEA, UK, and Switzerland:** where required, a Google-certified consent form is shown before ads
+  are requested. You can reopen available privacy choices from the app's Settings (Privacy options)
+  when offered by the consent framework.
+- **iOS tracking:** the app asks for App Tracking Transparency permission before using the IDFA for
+  tracking. If you decline, tracking is disabled for that device; you can change the permission in
+  iOS Settings → Privacy & Security → Tracking.
+- **Device-level advertising controls:** you can reset or delete your advertising ID and manage
+  personalized-ads settings in Android Settings (Google → Ads) and iOS Settings → Privacy &
+  Security → Apple Advertising.
+- **Local data:** uninstalling the app or clearing app data deletes preferences and reaction stats
+  stored on that device. You can also reset reaction statistics in the app's Settings.
+
+## Sharing and service providers
+
+We share information with service providers that help us operate the apps, including Google
+(AdMob, UMP, Play Billing, Firebase), and on Android AppLovin and Meta Audience Network. These
+providers process information under their agreements with us and their own privacy policies. We may
+also disclose information if required by law, to protect rights and safety, or in connection with a
+business transfer. We do not share information with other third parties for their independent
+marketing.
+
+Useful partner resources:
+
+- Google Privacy Policy: https://policies.google.com/privacy
+- Google AdMob data disclosure: https://developers.google.com/admob/ios/privacy/data-disclosure
+- AppLovin privacy: https://www.applovin.com/privacy/
+- Meta privacy: https://www.facebook.com/privacy/policy/
+
+## Retention and deletion
+
+Locally stored preferences and reaction stats remain on your device until you clear app data,
+uninstall the app, or reset them in Settings. Support correspondence is retained only as long as
+needed to resolve your request and meet legal obligations. Advertising, analytics, and crash data
+held by our providers are retained according to their policies and our configuration. Because we do
+not operate user accounts, we generally cannot identify you in provider systems; where applicable,
+you can contact us using the details below and we will help route a request or explain available
+controls.
+
+## Security
+
+We use reasonable technical and organizational measures to protect information. Data sent by the
+app and its SDKs uses encrypted connections where supported. No method of transmission or storage is
+completely secure, so we cannot guarantee absolute security.
+
+## Children
+
+The apps are not directed to children under 13 (or the applicable age of digital consent in your
+region), and we do not knowingly collect personal information from children. If you believe a child
+has provided information, contact us and we will take appropriate steps. The apps are not part of
+Google Play's Families program or Apple's Made for Kids program.
+
+## International transfers
+
+Our providers may process information in countries other than your own, including the United States,
+using safeguards such as standard contractual clauses where required. Provider privacy policies
+describe their transfer mechanisms.
+
+## Changes to this policy
+
+We may update this policy as the apps or legal requirements change. We will post the updated policy
+at this URL and revise the effective date. Material changes will be reflected before or alongside
+the affected app update.
+
+## Contact
+
+MegaMemeProductions
+Email: jillwilson1964@gmail.com
+Support: https://github.com/wasdcantmove/MegaMemeSupport/blob/main/README.md
+
+---
+
+## MegaMemeProductions Terms of Service
+
+By using the apps or the website at https://wasdcantmove.github.io/megamemeproductions/, you agree to
+these terms and to applicable laws. If you do not agree, do not use the apps or website.
+
+1. **License.** We grant you a personal, non-exclusive, non-transferable, revocable license to use
+   the apps for personal, non-commercial enjoyment, subject to the app-store terms that apply to
+   your download. You may not copy, modify, reverse engineer, redistribute, or commercially exploit
+   the apps except as permitted by law or by written permission.
+2. **Content.** The apps simulate weapon sounds and visual effects for entertainment. They are not
+   real weapons, do not provide firearm instructions, and should not be used to harass or threaten
+   others. All trademarks, artwork, audio, and code remain the property of their respective owners.
+3. **Purchases and ads.** Optional purchases are processed by the relevant app store. Advertising is
+   subject to the privacy policy above. Store refund rules apply.
+4. **Availability and changes.** We may update, suspend, or discontinue features, and may revise
+   these terms. Continued use after an update means you accept the revised terms.
+5. **Disclaimer.** The apps and website are provided “as is” and “as available”, without warranties
+   of any kind to the extent permitted by law. Audio and visual effects may vary by device.
+6. **Limitation of liability.** To the extent permitted by law, MegaMemeProductions is not liable
+   for indirect, incidental, special, or consequential damages arising from use of the apps or
+   website.
+7. **Governing law.** These terms are governed by the laws of Scotland, and the courts of Scotland
+   have exclusive jurisdiction, without prejudice to mandatory consumer protections in your country
+   of residence.
+8. **Contact.** Questions about these terms or the apps can be sent to jillwilson1964@gmail.com.
