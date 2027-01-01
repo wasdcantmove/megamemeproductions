@@ -18,8 +18,9 @@ you have. It applies to the apps identified above and to the public pages linked
   and device settings.
 - **On Android, Firebase Analytics and Crashlytics** help us understand app usage and fix crashes.
 - **You are in control.** EEA/UK/Swiss users receive a consent form where required by Google's User
-  Messaging Platform (UMP); iOS users control tracking through App Tracking Transparency (ATT); and
-  you can change available choices in your device settings or the app's privacy options.
+  Messaging Platform (UMP); users in applicable US states receive a privacy-choices form where
+  required; iOS users control tracking through App Tracking Transparency (ATT); and you can change
+  available choices in your device settings or the app's privacy options.
 
 ## Information processed
 
@@ -85,6 +86,9 @@ advertising; where that applies, you can opt out using the consent choices descr
 - **EEA, UK, and Switzerland:** where required, a Google-certified consent form is shown before ads
   are requested. You can reopen available privacy choices from the app's Settings (Privacy options)
   when offered by the consent framework.
+- **US state privacy rights:** where required, a US state privacy choices form lets you opt out of the
+  sale or sharing of your personal information. You can reopen available privacy choices from the
+  app's Settings (Privacy options) when offered by the consent framework.
 - **iOS tracking:** the app asks for App Tracking Transparency permission before using the IDFA for
   tracking. If you decline, tracking is disabled for that device; you can change the permission in
   iOS Settings → Privacy & Security → Tracking.
